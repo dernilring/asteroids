@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #111;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+#game-area {
+  position: relative;
+  width: 500px;
+  height: 500px;
+  background-color: #222;
+  border: 2px solid #444;
+  overflow: hidden;
+  border-color: rgba(255, 182, 193, 0.699);
+}
+
+.asteroid {
+  position: absolute;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  cursor: default;
+  user-select: none;
+  transition: transform 0.2s ease-out;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+  text-shadow: 1px 1px 3px black;
+  transform: translate(-50%, -50%);
+}
+
+#input-display {
+  position: absolute;
+  bottom: 60px;
+  left: 0;
+  text-align: center;
+  color: #fff;
+  font-size: 24px;
+  width: 100%;
+
+}
+
+#restart-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100px;
+  height: 50px;
+  display: none;
+  transform: translate(-50%, -50%);
+  background-color: lightpink;
+  color: #fff;
+}
+
+#score {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px black;
+}
+
+#level {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px black;
+}
+
+#rules {
+  display: none;
+  position: absolute;
+  top: 50%;
+  left: 46.5%;
+  color: #fff;
+  transform: translate(-50%, -50%);
+  background: rgb(207, 145, 154);
+  padding: 20px;
+  border: 2px solid rgb(46, 9, 64);
+  z-index: 1000;
+
+}
